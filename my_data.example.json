@@ -1,0 +1,11 @@
+{
+    "Email": "your-email@example.com",
+    "Password": "your-password",
+    "Job Title": "Software Engineer",
+    "Job Location": ["United States"],
+    "Required Keyword": "Engineer",
+    "Driver Path": "/path/to/chromedriver",
+    "Name": "Your Name",
+    "Resume Path": "resume.pdf",
+    "Message Template": "Hope you are well. I am interested in an opportunity in your organisation and wanted to ask if you would be comfortable referring me for the same ?\n\nI believe I would be an excellent fit for the role and would greatly appreciate your support.\n\nThe following is the link to the opening, have also attached my resume for your reference.\n\nPlease let me know if you need any more information.\n\nJob Link - "
+}
